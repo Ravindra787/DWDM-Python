@@ -1,0 +1,8 @@
+#adding elements in arrau
+ b =np.append(x.[6,4,2])
+
+#removing elements in array
+print("The elements in X before deleting:",x)
+newarray=n.delete(x,2)
+print("The elements in X after deleting:",newarray)
+
